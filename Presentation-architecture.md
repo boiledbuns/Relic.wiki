@@ -20,7 +20,7 @@ public val userLiveData : LiveData<UserModel>()
 ```
 
 ## Fragment creation
-I wasn't too satisfied with dat
+I wasn't too satisfied with the way fragments were being created because there was a disconnect between the data that was passed into the fragment when created externally and the data that the fragment needs to extract from its `arguments` on `onCreate`. As a result, every fragment will have static `create` function with whatever params the fragment needs to function. It'll be in charge of creating the bundle and supplying it with the necessary data.
 
 ## ViewModel creation
 
